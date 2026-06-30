@@ -1,0 +1,6 @@
+{
+  "name": "Taskora",
+  "description": "An AI-powered productivity companion that proactively assists users in planning, prioritizing, scheduling, and completing tasks with natural tone styling.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
