@@ -188,7 +188,7 @@ Taskora
 ## Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Taskora.git
+git clone https://github.com/AftabAhmedKhan183/Taskora.git
 ```
 
 ---
